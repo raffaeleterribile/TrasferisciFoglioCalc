@@ -1,0 +1,1 @@
+Semplice script Python creato per recuperare un foglio da un documento Open Document Calc partendo da una versione precedentre del file.
